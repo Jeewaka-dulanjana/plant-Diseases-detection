@@ -1,30 +1,32 @@
 # Plant Disease Detection
 
-Classifies plant diseases from leaf photos across 38 classes, comparing deep learning with traditional machine learning.
+Plant leaf disease classification (38 classes) comparing traditional ML, transfer learning and a custom CNN, using Python and TensorFlow.
 
 **Dataset:** [New Plant Diseases Dataset](https://www.kaggle.com/datasets/vipoooool/new-plant-diseases-dataset) (Kaggle)
 
 ## Deep learning results
 
-Measured on 17,570 images.
+Measured on 17,570 images (MobileNetV2 figures come from the benchmark summary).
 
 | Model | Accuracy | Macro F1 |
 |---|---|---|
 | ResNet50 | 99.31% | 0.9931 |
 | DenseNet121 | 99.03% | 0.9902 |
 | VGG16 | 98.76% | 0.9876 |
+| MobileNetV2 | 97.82% | 0.9765 |
 | InceptionV3 | 96.43% | 0.9644 |
 | Custom CNN | 90.42% | 0.9044 |
 
 ## Traditional machine learning
 
-These used a smaller sample (200 images per class, 64x64 grayscale, 1,520 test images), so they are not directly comparable with the table above.
+These used smaller 64x64 grayscale inputs and a smaller sample, so they are not directly comparable with the table above.
 
-| Model | Test accuracy |
-|---|---|
-| KNN | 30% |
-| Random Forest | Not yet reported |
-| K-Means clustering | Not yet reported |
+| Model | Test accuracy | Macro F1 |
+|---|---|---|
+| SVM | 48.16% | 0.4672 |
+| Random Forest | 42.30% | 0.4030 |
+| KNN | 30.00% | 0.2929 |
+| K-Means (unsupervised) | 18.50% cluster purity | ARI 0.059 |
 
 ## Charts
 
