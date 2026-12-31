@@ -1,0 +1,6 @@
+Fold,Sample Count,Accuracy (%),Macro F1-Score
+Fold 1,3515,98.95,0.9884
+Fold 2,3515,98.66,0.9884
+Fold 3,3514,98.86,0.9884
+Fold 4,3514,98.83,0.9884
+Fold 5,3514,98.98,0.9884
