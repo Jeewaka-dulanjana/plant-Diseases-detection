@@ -6,14 +6,13 @@ Plant leaf disease classification (38 classes) comparing traditional ML, transfe
 
 ## Deep learning results
 
-Measured on 17,570 images (MobileNetV2 figures come from the benchmark summary).
+Measured on 17,570 images.
 
 | Model | Accuracy | Macro F1 |
 |---|---|---|
 | ResNet50 | 99.31% | 0.9931 |
 | DenseNet121 | 99.03% | 0.9902 |
 | VGG16 | 98.76% | 0.9876 |
-| MobileNetV2 | 97.82% | 0.9765 |
 | InceptionV3 | 96.43% | 0.9644 |
 | Custom CNN | 90.42% | 0.9044 |
 
@@ -23,7 +22,6 @@ These used smaller 64x64 grayscale inputs and a smaller sample, so they are not 
 
 | Model | Test accuracy | Macro F1 |
 |---|---|---|
-| SVM | 48.16% | 0.4672 |
 | Random Forest | 42.30% | 0.4030 |
 | KNN | 30.00% | 0.2929 |
 | K-Means (unsupervised) | 18.50% cluster purity | ARI 0.059 |
